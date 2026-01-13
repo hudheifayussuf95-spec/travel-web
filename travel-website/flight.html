@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Flight Booking</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div class="booking-header">
+        <h1>Flight Booking</h1>
+        <p>Find the best flights and book your trip with ease.</p>
+    </div>
+
+    <div class="booking-container">
+        <form class="booking-form">
+            <label for="from">From</label>
+            <input type="text" id="from" placeholder="Departure city or airport" required />
+
+            <label for="to">To</label>
+            <input type="text" id="to" placeholder="Arrival city or airport" required />
+
+            <label for="depart-date">Departure Date</label>
+            <input type="date" id="depart-date" required />
+
+            <label for="return-date">Return Date</label>
+            <input type="date" id="return-date" />
+
+            <label for="passengers">Passengers</label>
+            <select id="passengers" required>
+                <option value="1">1 Passenger</option>
+                <option value="2">2 Passengers</option>
+                <option value="3">3 Passengers</option>
+                <option value="4">4 Passengers</option>
+                <option value="5">5 Passengers</option>
+            </select>
+            <label for="booking-class">Booking Class</label>
+            <select id="booking-class" required>
+                <option value="" disabled selected>Select class</option>
+                <option value="economy">Economy Class</option>
+                <option value="business">Business Class</option>
+                <option value="first">First Class</option>
+            </select>
+
+
+            <button type="button" onclick="location.href='payment.html'">Proceed to Payment</button>
+
+        </form>
+    </div>
+
+</body>
+
+</html>

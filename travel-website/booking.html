@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Booking</title>
+    <link rel="stylesheet" href="style.css">
+    <a href="index.html" class="active">Home</a>
+</head>
+
+<body>
+
+    <div class="booking-header">
+        <h1>Hotel Booking</h1>
+        <p>Book your stay with the best comfort & best rates.</p>
+    </div>
+
+    <div class="booking-container">
+
+        <form class="booking-form">
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Check-In Date</label>
+            <input type="date" required>
+
+            <label>Check-Out Date</label>
+            <input type="date" required>
+
+            <label>Number of Guests</label>
+            <input type="number" placeholder="Guests" min="1" required>
+
+            <label>Select Room Type</label>
+            <select required>
+                <option>Standard Room</option>
+                <option>Deluxe Room</option>
+                <option>Executive Suite</option>
+                <option>Family Room</option>
+            </select>
+
+            <button type="button" onclick="location.href='payment.html'">Proceed to Payment</button>
+        </form>
+
+    </div>
+
+</body>
+
+</html>
